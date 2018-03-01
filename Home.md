@@ -12,7 +12,6 @@ Welcome to the CS551_LabAssignment3 wiki!
 # Use Case :
 ###Login and register using firebase.
 
-
 ![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment3/blob/master/Documentation/1.PNG)
 
 
@@ -23,6 +22,19 @@ Welcome to the CS551_LabAssignment3 wiki!
 
 
 ![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment3/blob/master/Documentation/4.PNG)
+
+
+### Necessary code changes are done to use firebase as follows:
+
+
+![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment3/blob/master/Documentation/build1.PNG)
+
+
+![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment3/blob/master/Documentation/buildgradle.PNG)
+
+
+![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment3/blob/master/Documentation/firebase%20permissiom.PNG)
+
 
 
 ###  The android application analyses your uploaded image and gives you the related tags.
