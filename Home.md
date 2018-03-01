@@ -13,6 +13,18 @@ Welcome to the CS551_LabAssignment3 wiki!
 ###Login and register using firebase.
 
 
+![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment3/blob/master/Documentation/1.PNG)
+
+
+![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment3/blob/master/Documentation/2.PNG)
+
+
+![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment3/blob/master/Documentation/3.PNG)
+
+
+![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment3/blob/master/Documentation/4.PNG)
+
+
 ###  The android application analyses your uploaded image and gives you the related tags.
 # Implementation :
 ###  Used file stack api for image uploading Imagga api for image analysis and tagging. You can upload images from FAcebook,Instagram, Dropbox Your device or even take pictures from phone
