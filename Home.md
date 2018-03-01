@@ -10,6 +10,9 @@ Welcome to the CS551_LabAssignment3 wiki!
 ### Firebase cloud service
 ### Use any smart phone hardware feature 
 # Use Case :
+###Login and register using firebase.
+
+
 ###  The android application analyses your uploaded image and gives you the related tags.
 # Implementation :
 ###  Used file stack api for image uploading Imagga api for image analysis and tagging. You can upload images from FAcebook,Instagram, Dropbox Your device or even take pictures from phone
