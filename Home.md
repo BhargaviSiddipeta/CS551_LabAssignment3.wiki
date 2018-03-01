@@ -36,6 +36,8 @@ Welcome to the CS551_LabAssignment3 wiki!
 ![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment3/blob/master/Documentation/firebase%20permissiom.PNG)
 
 
+![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment3/blob/master/Documentation/firebase.PNG)
+
 
 ###  The android application analyses your uploaded image and gives you the related tags.
 # Implementation :
